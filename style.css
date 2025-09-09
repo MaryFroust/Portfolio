@@ -22,6 +22,7 @@ time, mark, audio, video {
     font-size: 100%;
     font: inherit;
     vertical-align: baseline;
+
 }
 
 /* HTML5 display-role reset for older browsers */
@@ -84,6 +85,10 @@ body {
     margin-left: auto;
     margin-right: auto;
     width: 90%;
+
+
+
+    
 }
 .section{
     display: flex;
@@ -342,7 +347,8 @@ body {
 }
 .service-card__box{
     margin-bottom: 7rem;
-    border: 2px solid #00372b;
+    /* border: 2px solid #00372b; */
+    border: 2px solid  #f806f8;
     padding: 1.5rem;
     border-radius: 15px;
     position: relative;
@@ -372,7 +378,8 @@ body {
     width: 100px;
     height: 100px;
     border-radius: 50%;
-    background-color: #00FF94;
+    /* background-color: #00FF94; */
+    background-color: #f806f8;
     top: 0;
     left: 0;
     z-index: -1;

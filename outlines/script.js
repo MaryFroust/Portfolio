@@ -3,8 +3,8 @@ const navToggle = document.querySelector(".mobile-nav-toggle");
 
 const navLink = document.querySelectorAll(".nav-link");
 
-navToggle.addEventListener("click", () => {
-  const visibility = primaryNav.getAttribute("data-visible");
+// navToggle.addEventListener("click", () => {
+//   const visibility = primaryNav.getAttribute("data-visible");
 
   if (visibility === "false") {
     primaryNav.setAttribute("data-visible", true);

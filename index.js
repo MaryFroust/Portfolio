@@ -10,6 +10,32 @@ const BREAKPOINT = 576;
 let currentServiceBG = null;
 let currentActiveLink = document.querySelector('.nav__list-link.active');
 
+
+
+function initialize() {
+    emailjs.init({
+        publicKey: "EJI1VsR-fLghEsAgV", // Replace with your Public Key
+    });
+}
+initialize();
+
+window.onload = function() {
+    document.getElementById('contact-form').addEventListener('submit', function(event) {
+        event.preventDefault(); // Prevent the default form submission
+
+        emailjs.sendForm('service_cfoj6az', 'template_x9eq4oc', this) // Use 'this' to refer to the form
+            .then(function() {
+                alert('Email sent successfully!');
+            }, function(error) {
+                console.error('Email sending failed:', error);
+                alert('Email sending failed. Please try again.');
+            });
+    });
+}
+
+
+
+
 // Remove the active state once the breakpoint is reached
 const resetActiveState = ()=>{
   NAV_LIST.classList.remove('nav--active');

@@ -14,13 +14,17 @@
 
     <!-- CSS & JS -->
     <link rel="stylesheet" href="./style.css" />
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"defer></script>
+
     <script src="./index.js" defer></script>
 
+
+    
     <!-- Meta Tags -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="100% FREE Professional Portfolio Templates - Plain Template" />
     <meta name="keywords" content="OSSPH, Free portfolio" />
-    <title> Hax | a Freefolio template by OSSPH</title>
+    <title> Mary's Portfolio</title>
 
     <!-- Icons -->
     <link rel="icon" href="./favicon.ico">
@@ -39,6 +43,8 @@
 
 <body>
     <main>
+<!-- <span class="service-card__bg"></span> -->
+
         <!-- Hero Header -->
         <header id="heroHeader" class="hero-header">
             <nav id="navBar" class="nav">
@@ -110,13 +116,12 @@
                     </p>
                     <a href="#" class="header__resume">Resume</a>
 
-                     <a href="https://www.linkedin.com/in/mary-froust-a78b3134b/" target="_blank"
-                                class="header__link">
-                                <img src="images/LI-In-Bug.png" alt="LinkedIn logo"
-                                    style="width:40px; height:40px; vertical-align:middle;">
-                            </a>
+                    <a href="https://www.linkedin.com/in/mary-froust-a78b3134b/" target="_blank" class="header__link">
+                        <img src="images/LI-In-Bug.png" alt="LinkedIn logo"
+                            style="width:40px; height:40px; vertical-align:middle;">
+                    </a>
 
-                </div>  
+                </div>
                 <div class="header__right">
                     <img src="./assets/illustrations/header.svg" alt="Header section illustration" />
                 </div>
@@ -165,22 +170,18 @@
             <div class="works">
                 <article class="work">
                     <div class="work__box">
-                        <span class="work__img-box">
-
- <a href="https://www.linkedin.com/in/mary-froust-a78b3134b/" target="_blank"
-                                class="project__link">
-                                <!-- <img src="images/LI-In-Bug.png" alt="LinkedIn logo" -->
-                                    <!-- style="width:40px; height:40px; vertical-align:middle;"> -->
+                        <span class="work__img-box">   
+                            <a href="https://maryfroust.github.io/react-imager/" target="_blank" class="project__link">                               
+                                <!-- style="width:40px; height:40px; vertical-align:middle;"> -->
+                                <img src="./projects/react-imager.png" alt="My Work 1" />
                             </a>
-
-
-                            <img src="./images/react-imager.png" alt="My Work 1" />
                         </span>
                         <h3 class="work__title">React-Imager</h3>
                         <span class="work__badges">
                             <span class="work__badge">HTML</span>
                             <span class="work__badge">CSS</span>
                             <span class="work__badge">JavaScript</span>
+                            <span class="work__badge">React</span>
                         </span>
                     </div>
                 </article>
@@ -251,19 +252,18 @@
                 </article>
             </div>
         </section>
-
         <!-- Contact -->
         <section id="contact" class="section container">
             <h2 class="section__title">Let's Connect!</h2>
             <div class="contact">
-                <form class="contact__form">
+                <form class="contact__form"id="contact-form">
                     <div class="contact__field-wrapper">
-                        <label for="contactNameTxt">Name:</label>
-                        <input id="contactNameTxt" type="text" placeholder="What's your name?" />
+                        <label for="contactNameTxt">Name:</label>               
+                        <input id="contactNameTxt" name="user_email" type="text" placeholder="What's your email?" />
                     </div>
                     <div class="contact__field-wrapper">
                         <label for="contactDescriptionTxt">Message:</label>
-                        <textarea id="contactDescriptionTxt" placeholder="Lets connect!"></textarea>
+                        <textarea id="contactDescriptionTxt" name="user_message" placeholder="Lets connect!"></textarea>
                     </div>
 
                     <button type="submit" class="contact__submit-btn">Submit</button>
